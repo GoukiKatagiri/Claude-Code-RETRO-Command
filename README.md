@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> このコマンドは [Claude-Code-Session-Management](https://github.com/GoukiKatagiri/Claude-Code-Session-Management) に統合されました。最新版はそちらを参照してください。
+
 # /retro - Claude Code Session Retrospective Command
 
 セッション終了時にワークフローを振り返り、改善提案を行う [Claude Code](https://docs.anthropic.com/en/docs/claude-code) のカスタムスラッシュコマンドです。
